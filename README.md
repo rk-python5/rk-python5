@@ -22,8 +22,8 @@
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-7B1E2B?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-7B1E2B?style=for-the-badge&logo=gmail&logoColor=F2E8DC" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/rehaan-khatri-893328234/"><img src="https://img.shields.io/badge/LinkedIn-7B1E2B?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:rehaankh7@gmail.com"><img src="https://img.shields.io/badge/Email-7B1E2B?style=for-the-badge&logo=gmail&logoColor=F2E8DC" alt="Email" /></a>
 
 <img src="footer.svg" width="100%" alt="" />
 
